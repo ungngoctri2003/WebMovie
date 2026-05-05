@@ -1,0 +1,13 @@
+{
+  "name": "web-movie",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && concurrently -n BE,FE -c blue,green \"npm install --prefix BE_MOVIE_NEW\" \"npm install --legacy-peer-deps --prefix FE_MOVIE_NEW\"",
+    "setup": "npm run install:all",
+    "dev": "concurrently -n BE,FE -c blue,green \"npm run dev --prefix BE_MOVIE_NEW\" \"npm start --prefix FE_MOVIE_NEW\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

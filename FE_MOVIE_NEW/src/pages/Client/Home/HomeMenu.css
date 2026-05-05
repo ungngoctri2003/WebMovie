@@ -1,0 +1,39 @@
+.custom-modal .ant-modal-content {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Loại bỏ hoàn toàn padding của Modal */
+.custom-modal .ant-modal-body {
+  padding: 0 !important;
+}
+
+/* Điều chỉnh Modal để loại bỏ viền trắng bên ngoài */
+.no-border-modal .ant-modal {
+  padding: 0 !important;
+  max-width: 600px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.no-border-modal .ant-modal-close {
+  top: 10px;
+  right: 10px;
+}
+
+/* Animation cho Modal */
+.custom-modal .ant-modal {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
