@@ -23,7 +23,6 @@ import { motion } from "framer-motion";
 const FeedPage = () => {
   const dispatch = useDispatch();
   const { lstPosts } = useSelector((state) => state.QuanLyBaiVietReducer);
-  const userLogin = JSON.parse(sessionStorage.getItem("USER_LOGIN"));
 
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true); // State for skeleton loading
@@ -112,8 +111,8 @@ const FeedPage = () => {
           style={{ display: "flex", alignItems: "center", padding: "8px" }}
         >
           <Avatar
-            src={userLogin.avatar}
-            alt={userLogin.userName}
+            src={post.avatar}
+            alt={post.author}
             sx={{ width: 40, height: 40 }}
           />
           <div style={{ marginLeft: "16px" }}>
@@ -122,7 +121,7 @@ const FeedPage = () => {
               sx={{ fontWeight: 600 }}
               className="dark:text-white"
             >
-              {userLogin.userName}
+              {post.author}
             </Typography>
             <Typography
               variant="body2"

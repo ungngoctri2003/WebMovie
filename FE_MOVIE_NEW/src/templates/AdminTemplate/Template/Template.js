@@ -22,7 +22,7 @@ import { SIGN_OUT } from "../../../redux/Types/QuanLyNguoiDungType";
 import { history } from "./../../../App";
 import { SlLogout } from "react-icons/sl";
 import { FaUserCircle } from "react-icons/fa";
-import { MdLogout, MdOutlineLocalPostOffice } from "react-icons/md";
+import { MdLogout } from "react-icons/md";
 import { PiFlagBannerBold } from "react-icons/pi";
 import { BsPostcardHeart } from "react-icons/bs";
 const { Sider, Header } = Layout;
@@ -129,12 +129,6 @@ export default function Template(props) {
                   </Menu.Item>
                   <Menu.Item key="/Admin/Banners" icon={<PiFlagBannerBold />}>
                     <NavLink to="/Admin/Banners">Banner</NavLink>
-                  </Menu.Item>
-                  <Menu.Item
-                    key="/Admin/Feedback"
-                    icon={<MdOutlineLocalPostOffice />}
-                  >
-                    <NavLink to="/Admin/Feedback">Feedback</NavLink>
                   </Menu.Item>
                   <Menu.Item key="/Admin/Posts" icon={<BsPostcardHeart />}>
                     <NavLink to="/Admin/Posts">Bài Viết</NavLink>

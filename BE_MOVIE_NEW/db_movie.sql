@@ -177,10 +177,10 @@ CREATE TABLE `feedbacks` (
 --
 
 INSERT INTO `feedbacks` (`id`, `name`, `email`, `message`, `cumRap`, `rapChieu`, `createdAt`, `updatedAt`) VALUES
-(5, 'TRÍ ỨNG', 'lamcongtri2003@gmail.com', 'Rapj oke', '1', '2', '2026-05-05 16:18:10', '2026-05-05 16:18:10'),
+(5, 'TRÍ ỨNG', 'xuanv319@gmail.com', 'Rapj oke', '1', '2', '2026-05-05 16:18:10', '2026-05-05 16:18:10'),
 (7, 'nhung', 'velvet05032003@gmail.com', 'ưefsdcsd', 'Hà Nội', 'Mỹ đình', '2026-05-05 01:38:15', '2026-05-05 01:38:15'),
-(8, 'TRÍ ỨNG', 'lamcongtri2003@gmail.com', 'Tôi cảm thấy môi trường thiếu chuyên nghiệp cần cải thiện lại thái độ làm việc của nhân viên. Cảm ơnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn', 'Hà Nội', 'Beta Mỹ Đình', '2026-05-05 13:40:10', '2026-05-05 13:40:10'),
-(9, 'TRÍ ỨNG', 'lamcongtri2003@gmail.com', 'Tôi cảm thấy rất vui khi đến rạp', 'Hà Nội', 'Beta Mỹ Đình', '2026-05-05 10:20:29', '2026-05-05 10:20:29'),
+(8, 'TRÍ ỨNG', 'xuanv319@gmail.com', 'Tôi cảm thấy môi trường thiếu chuyên nghiệp cần cải thiện lại thái độ làm việc của nhân viên. Cảm ơnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn', 'Hà Nội', 'Beta Mỹ Đình', '2026-05-05 13:40:10', '2026-05-05 13:40:10'),
+(9, 'TRÍ ỨNG', 'xuanv319@gmail.com', 'Tôi cảm thấy rất vui khi đến rạp', 'Hà Nội', 'Beta Mỹ Đình', '2026-05-05 10:20:29', '2026-05-05 10:20:29'),
 (10, '\' ', 'abcd@gmail.com', '<h1>hello</h1>', '\'', '\'', '2026-05-05 08:59:01', '2026-05-05 08:59:01'),
 (11, 'Hồ Thị Nhung', 'velvet05032003@gmail.com', 'Rạp chiếu phim rất sạch sẽ. Nhân viên nhiệt tình, thân thiện', 'Hà Nội', 'Beta Mỹ Đình', '2026-05-05 14:08:20', '2026-05-05 14:08:20'),
 (12, 'dung', 'luongthuydung1803@gmail.com', 'rạp không có gì để chê', 'Hà Nội', 'Beta Mỹ Đình', '2026-05-05 16:46:52', '2026-05-05 16:46:52');

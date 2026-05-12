@@ -50,7 +50,6 @@ import Loading from "./components/Loading/Loading";
 import io from "socket.io-client";
 import { DOMAIN_STATIC_FILE } from "./utils/Settings/config";
 import Banner from "./pages/Admin/Banner";
-import Feedback from "./pages/Admin/Feedback/FeedBack";
 import CreateBanner from "./pages/Admin/Banner/Create";
 import EditBanner from "./pages/Admin/Banner/Edit";
 import RoomPreview from "./components/Room/Preview";
@@ -179,8 +178,6 @@ export default function App() {
           exact
           Component={TypeUserEdit}
         />
-        {/* Feedback */}
-        <Template path="/Admin/Feedback" exact Component={Feedback} />
         {/* //! Banner */}
         <Template path="/Admin/Banners" exact Component={Banner} />
         <Template path="/Admin/Banners/Create" exact Component={CreateBanner} />

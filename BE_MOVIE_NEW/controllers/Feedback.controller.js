@@ -64,7 +64,7 @@ const replyFeedback = async (req, res) => {
       service: "gmail",
       auth: {
         type: "OAuth2",
-        user: "lamcongtri2003@gmail.com",
+        user: "xuanv319@gmail.com",
         clientId: CLIENT_ID,
         clientSecret: CLIENT_SECRET,
         refreshToken: REFRESH_TOKEN,
@@ -73,7 +73,7 @@ const replyFeedback = async (req, res) => {
     });
 
     let info = await transporter.sendMail({
-      from: '"Beta Movie" <lamcongtri2003@gmail.com>', // sender address
+      from: '"Beta Movie" <xuanv319@gmail.com>', // sender address
       to: email.toLowerCase(), // receiver email
       subject: "PHẢN HỒI TỪ QUẢN TRỊ VIÊN RẠP CHIẾU BETACIEMAS", // Subject line
       attachDataUrls: true,

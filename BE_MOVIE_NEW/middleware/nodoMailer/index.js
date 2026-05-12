@@ -21,7 +21,7 @@ const sendMail = async (req, res) => {
       service: "gmail",
       auth: {
         type: "OAuth2",
-        user: "lamcongtri2003@gmail.com",
+        user: "xuanv319@gmail.com",
         clientId: CLIENT_ID,
         clientSecret: CLIENT_SECRET,
         refreshToken: REFRESH_TOKEN,
@@ -30,7 +30,7 @@ const sendMail = async (req, res) => {
     });
 
     let info = await transporter.sendMail({
-      from: '"Beta Movie" <lamcongtri2003@gmail.com>', // sender address
+      from: '"Beta Movie" <xuanv319@gmail.com>', // sender address
       to: email.toLowerCase(), // list of receivers
       subject: "Beta Movie ", // Subject line
       attachDataUrls: true, //to accept base64 content in messsage

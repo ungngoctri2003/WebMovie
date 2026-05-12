@@ -153,7 +153,7 @@ export default function Footer() {
               </li>
               <li>
                 <p className="text-black dark:text-white mb-1 text-lg">
-                  Email hỗ trợ : lamcongtri2003@gmail.com
+                  Email hỗ trợ : xuanv319@gmail.com
                 </p>
               </li>
             </ul>
